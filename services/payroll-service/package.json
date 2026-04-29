@@ -4,9 +4,9 @@
   "description": "Nexora Payroll Processing Service",
   "main": "dist/main.js",
   "scripts": {
-    "dev": "nest start --watch",
-    "build": "nest build",
-    "start": "node dist/main",
+    "dev": "node init && nest start --watch",
+    "build": "node init && nest build",
+    "start": "node init && node dist/main",
     "lint": "eslint src --ext .ts",
     "test": "jest",
     "test:integration": "jest --config jest.integration.config.ts --no-coverage --runInBand",

@@ -4,9 +4,9 @@
   "description": "Nexora Auth Service - Handles authentication, authorization, OAuth, SAML, MFA",
   "main": "dist/src/main.js",
   "scripts": {
-    "dev": "nest start --watch",
-    "build": "nest build",
-    "start": "node dist/src/main",
+    "dev": "node init && nest start --watch",
+    "build": "node init && nest build",
+    "start": "node init && node dist/src/main",
     "lint": "eslint src --ext .ts",
     "test": "jest",
     "test:unit": "jest --config jest.config.js --no-coverage",
