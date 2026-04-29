@@ -4,9 +4,9 @@
   "description": "Nexora Knowledge Base Service - Company wiki, spaces, pages, versioning, search",
   "main": "dist/main.js",
   "scripts": {
-    "dev": "nest start --watch",
-    "build": "nest build",
-    "start": "node dist/main",
+    "dev": "node init && nest start --watch",
+    "build": "node init && nest build",
+    "start": "node init && node dist/main",
     "lint": "eslint src --ext .ts",
     "test": "jest"
   },
@@ -32,5 +32,7 @@
     "ts-jest": "^29.0.0",
     "typescript": "^5.0.0"
   },
-  "engines": { "node": ">=20.0.0" }
+  "engines": {
+    "node": ">=20.0.0"
+  }
 }
