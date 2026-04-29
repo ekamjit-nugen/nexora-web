@@ -4,9 +4,9 @@
   "description": "Nexora API Gateway - central routing for all microservices",
   "main": "dist/main.js",
   "scripts": {
-    "dev": "ts-node src/main.ts",
-    "build": "tsc",
-    "start": "node dist/main.js"
+    "dev": "node init && ts-node src/main.ts",
+    "build": "node init && tsc",
+    "start": "node init && node dist/main.js"
   },
   "dependencies": {
     "axios": "^1.6.0",
