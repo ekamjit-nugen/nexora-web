@@ -14,9 +14,3 @@ module.exports = {
     '^src/(.*)$': '<rootDir>/$1',
   },
 };
-
-/*
- * When: Jest test runner initializes
- * if: jest.config.js is found in project root
- * then: apply configuration for TypeScript compilation and test discovery
- */
